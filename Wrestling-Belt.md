@@ -1,6 +1,6 @@
 # 🏆 Wrestling Belt
 
-[🏠 Wiki Home](Home) · [🎭 Operator Skins](Operator-Skins) · [💎 Relics](Relics)
+[🏠 Wiki Home](Home) · [🎭 Operator Skins](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Operator%E2%80%90Skins) · [💎 Relics](Relics)
 
 Use the Wrestling Belt checklist to track all 18 weapon requirements during your Totenreich run.
 
