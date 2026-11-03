@@ -14,7 +14,7 @@ Choose a section to learn how its checklist works.
 
 | Section | What You Can Track |
 |---|---|
-| [🎭 Operator Skins](Operator-Skins) | Earnable Zombies and Endgame operator rewards, including eligible BO6 carry-forward skins. |
+| [🎭 Operator Skins](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Operator%E2%80%90Skins) | Earnable Zombies and Endgame operator rewards, including eligible BO6 carry-forward skins. |
 | [💎 Relics](Relics) | Your 30-relic collection, portal requirements, and trial guides. |
 | [🏆 Wrestling Belt](Wrestling-Belt) | All 18 weapon requirements during a Wrestling Belt attempt. |
 
