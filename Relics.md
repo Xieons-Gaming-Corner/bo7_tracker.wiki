@@ -6,6 +6,8 @@ Track your relic collection and browse portal-opening instructions, trial requir
 
 [Open the XGC BO7 Zombies Tracker](https://xieons-gaming-corner.github.io/bo7_tracker/)
 
+<img width="720" height="535" alt="image" src="https://github.com/user-attachments/assets/772950cc-fa74-4db3-8ebc-e4b6def96033" />
+
 ## ✅ How to Use
 
 1. Open the relic checklist.
