@@ -6,6 +6,9 @@ Track earnable operator rewards from Black Ops 7 Zombies and Endgame, including 
 
 [Open the XGC BO7 Zombies Tracker](https://xieons-gaming-corner.github.io/bo7_tracker/)
 
+<img width="527" height="418" alt="image" src="https://github.com/user-attachments/assets/501af927-ad73-419d-a2e3-7c76eb6281e8" />
+
+
 ## ✅ How to Use
 
 1. Open the operator skin checklist.
