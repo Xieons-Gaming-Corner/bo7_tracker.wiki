@@ -1,6 +1,6 @@
 # 💎 Relics
 
-[🏠 Wiki Home](Home) · [🎭 Operator Skins](Operator-Skins) · [🏆 Wrestling Belt](Wrestling-Belt)
+[🏠 Wiki Home](Home) · [🎭 Operator Skins](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Operator%E2%80%90Skins) · [🏆 Wrestling Belt](Wrestling-Belt)
 
 Track your relic collection and browse portal-opening instructions, trial requirements, and strategy notes.
 
