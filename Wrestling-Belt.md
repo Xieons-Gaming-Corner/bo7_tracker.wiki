@@ -6,6 +6,8 @@ Use the Wrestling Belt checklist to track all 18 weapon requirements during your
 
 [Open the XGC BO7 Zombies Tracker](https://xieons-gaming-corner.github.io/bo7_tracker/)
 
+<img width="523" height="499" alt="image" src="https://github.com/user-attachments/assets/d47d56b8-8fa8-4564-80b1-7a3b0e47d17b" />
+
 ## ✅ How to Use
 
 1. Open the Wrestling Belt weapon checklist.
