@@ -19,10 +19,8 @@ Choose a section to learn how its checklist works.
 | [🏆 Wrestling Belt](Wrestling-Belt) | All 18 weapon requirements during a Wrestling Belt attempt. |
 | [❓ Dark Ops Calling Cards](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Dark-Ops-Calling-Card-Challenges) | All Dark Ops Challenges |
 | [4️⃣ Pack-A-Punch IV Special Abilities](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Pack%E2%80%90a%E2%80%90Punch-IV-Special-Abilities) | All special pack4 weapon traits |
-### 🧸 Coming Soon: Super Easter Egg Toys
-
-A dedicated Super Easter Egg Toy checklist will be added in a future update.
-
+| Super Easter Egg Toys Were Added | Check tracker |
+| | |
 ## ✅ Getting Started
 
 1. Open the tracker.
