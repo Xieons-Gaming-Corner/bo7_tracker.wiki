@@ -1,37 +1,49 @@
 # 🏆 XGC BO7 Zombies Tracker Wiki
 
-Welcome to the official guide hub for the XGC BO7 Zombies Tracker—a free, mobile-friendly checklist from Xieon’s Gaming Corner.
+Welcome to the official guide hub for the XGC BO7 Zombies Tracker—a free, mobile-friendly tracker from Xieon’s Gaming Corner.
 
-Track your earnable operator skins, relic unlocks, and Wrestling Belt weapon progress without an account or installation.
+Track earnable operator skins, relic unlocks, Wrestling Belt weapon progress, Super Easter Egg Toys, and Zombies Dark Ops Calling Cards. Explore all Pack-a-Punch IV special abilities—all without an account or installation.
 
 ## 🚀 Open the Tracker
 
 [Launch the XGC BO7 Zombies Tracker](https://xieons-gaming-corner.github.io/bo7_tracker/)
 
-## 📚 Tracker Guides
+## 📚 Tracker Sections & Guides
 
-Choose a section to learn how its checklist works.
+Choose a section to explore its checklist, requirements, or reference information.
 
-| Section | What You Can Track |
+| Section | What’s Included |
 |---|---|
 | [🎭 Operator Skins](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Operator%E2%80%90Skins) | Earnable Zombies and Endgame operator rewards, including eligible BO6 carry-forward skins. |
-| [💎 Relics](Relics) | Your 30-relic collection, portal requirements, and trial guides. |
-| [🏆 Wrestling Belt](Wrestling-Belt) | All 18 weapon requirements during a Wrestling Belt attempt. |
-| [❓ Dark Ops Calling Cards](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Dark-Ops-Calling-Card-Challenges) | All Dark Ops Challenges |
-| [4️⃣ Pack-A-Punch IV Special Abilities](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Pack%E2%80%90a%E2%80%90Punch-IV-Special-Abilities) | All special pack4 weapon traits |
-| Super Easter Egg Toys Were Added | Check tracker |
-| | |
+| [💎 Relics](Relics) | Relic collection tracking, portal requirements, unlock prerequisites, and trial guides, including Mister Peaks. |
+| [🏆 Wrestling Belt](Wrestling-Belt) | All 18 weapon requirements during a Wrestling Belt attempt, with weapon locations and instructions. |
+| [❓ Zombies Dark Ops Calling Cards](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Dark-Ops-Calling-Card-Challenges) | Zombies Dark Ops Calling Cards and their challenge requirements. |
+| [4️⃣ Pack-a-Punch IV Special Abilities](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Pack%E2%80%90a%E2%80%90Punch-IV-Special-Abilities) | All Pack-a-Punch IV special abilities and weapon traits. |
+| [🧸 Super Easter Egg Toys](https://xieons-gaming-corner.github.io/bo7_tracker/) | A dedicated toy checklist in the tracker, including Tessie, Caltheris, the Twins Dolls, the Guardian, Z-Rez, and the Warden Doll. |
+
 ## ✅ Getting Started
 
 1. Open the tracker.
-2. Choose a checklist.
-3. Expand an entry to read its requirements or instructions.
-4. Complete the requirement in-game.
-5. Check off the entry and follow your progress.
+2. Choose the section you want to use.
+3. Expand an entry to read its requirements, instructions, or reference details.
+4. Complete the corresponding requirement in-game.
+5. Where a completion checkbox is available, check off the entry and follow your progress.
 
-The tracker is manual. It does not connect to your game or automatically verify completion.
+The tracker is manual. It does not connect to your game, detect unlocks, or automatically verify completion.
 
-Opening a guide or clicking an image does not change its completion status.
+Opening a guide or clicking an image does not change an entry’s completion status.
+
+Completing a checklist does not grant an in-game reward. You must still satisfy the corresponding in-game requirements.
+
+## 🏆 Wrestling Belt Progress
+
+The Wrestling Belt weapon checklist and the relic collection checklist serve different purposes:
+
+- Use the weapon checklist to track all 18 weapon requirements during your run.
+- Use the relic guide for portal requirements, trial rules, and strategy.
+- Mark the Wrestling Belt relic complete only after finishing its in-game trial and receiving the unlock.
+
+Completing the weapon checklist does not automatically complete the relic checklist or unlock the relic.
 
 ## ⏱️ Important: Progress Is Temporary
 
@@ -48,9 +60,15 @@ Take screenshots before leaving if you want a record of your checklist.
 
 ## 📖 About These Guides
 
-These are community-written references. Updates and patches may change requirements or trial behavior.
+These are community-written references. Game updates and patches may change requirements, locations, abilities, or trial behavior.
 
-Follow in-game prompts and timers, read marked verification notes, and consult linked walkthroughs when additional detail is needed.
+- Follow current in-game prompts and timers.
+- Read trial restrictions before starting an attempt.
+- Review marked verification notes when details are uncertain.
+- Consult linked walkthroughs when additional instructions are needed.
+- Treat recommended equipment as advice unless a guide explicitly identifies it as required.
+
+The tracker cannot verify qualifying kills, detect your loadout, or confirm an in-game unlock.
 
 ## 📜 License & Attribution
 
@@ -69,10 +87,16 @@ This permission applies only to original project code owned by XGC. Call of Duty
 
 Found an incorrect requirement, missing reward, outdated guide, or bug?
 
-Include the affected entry, what happened, and a screenshot or error message if available.
+Include:
+
+- The affected tracker section and entry.
+- What happened or what needs correcting.
+- A screenshot or error message, if available.
 
 [Join Xieon’s Gaming Corner on Discord](https://discord.gg/Xieon)
 
 ---
 
-Unofficial community tool from Xieon’s Gaming Corner. Not affiliated with or endorsed by Activision.
+Created by [@Xieon](https://github.com/Xieon) for Xieon’s Gaming Corner.
+
+Unofficial community tool. Not affiliated with or endorsed by Activision.
