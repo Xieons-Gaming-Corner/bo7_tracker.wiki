@@ -17,7 +17,7 @@ Choose a section to explore its checklist, requirements, or reference informatio
 | [🎭 Operator Skins](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Operator%E2%80%90Skins) | Earnable Zombies and Endgame operator rewards, including eligible BO6 carry-forward skins. |
 | [💎 Relics](Relics) | Relic collection tracking, portal requirements, unlock prerequisites, and trial guides, including Mister Peaks. |
 | [🏆 Wrestling Belt](Wrestling-Belt) | All 18 weapon requirements during a Wrestling Belt attempt, with weapon locations and instructions. |
-| [❓ Zombies Dark Ops Calling Cards](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Dark-Ops-Calling-Card-Challenges) | Zombies Dark Ops Calling Cards and their challenge requirements. |
+| [❓ Zombies Dark Ops Calling Cards](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Dark-Ops-Calling-Card-Challenges) | Zombies Dark Ops Calling Cards and their challenge requirements with calling card images |
 | [4️⃣ Pack-a-Punch IV Special Abilities](https://github.com/Xieons-Gaming-Corner/bo7_tracker/wiki/Pack%E2%80%90a%E2%80%90Punch-IV-Special-Abilities) | All Pack-a-Punch IV special abilities and weapon traits. |
 | [🧸 Super Easter Egg Toys](https://xieons-gaming-corner.github.io/bo7_tracker/) | A dedicated toy checklist in the tracker, including Tessie, Caltheris, the Twins Dolls, the Guardian, Z-Rez, and the Warden Doll. |
 
